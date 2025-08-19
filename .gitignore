@@ -1,0 +1,40 @@
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
+.ipynb_checkpoints/
+
+# Secrets / keys
+.env
+kaggle.json
+*.key
+*.pem
+
+# Data & models
+data/raw/
+data/interim/
+data/processed/
+models/
+artifacts/
+
+# Misc
+*.parquet
+*.feather
+*.pkl
+# repo hygiene additions
+*.zip
+data/
+models/
+artifacts/
+*.parquet
+*.feather
+*.pkl
+# repo hygiene additions
+*.zip
+data/
+models/
+artifacts/
+*.parquet
+*.feather
+*.pkl

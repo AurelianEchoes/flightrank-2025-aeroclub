@@ -1,0 +1,4 @@
+cap_k,hit3_all,hit3_ge11,best_iter,best_ndcg3,model_path
+800,0.4728538942581012,0.3947353744911048,349,0.3891589027789257,/Users/jt/Documents/Kaggle_competition/experiments/best_models/xgb_ranker_k800.json
+1000,0.4730433958688649,0.39490268250515864,348,0.3884358660389621,/Users/jt/Documents/Kaggle_competition/experiments/best_models/xgb_ranker_k1000.json
+1200,0.4736592761038469,0.3962969159556076,345,0.3882011913980002,/Users/jt/Documents/Kaggle_competition/experiments/best_models/xgb_ranker_k1200.json
